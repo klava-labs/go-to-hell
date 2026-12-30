@@ -1,0 +1,4 @@
+node_modules/
+/go-to-hell/
+*.tgz
+.DS_Store

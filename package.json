@@ -1,0 +1,12 @@
+{
+  "name": "go-to-hell",
+  "version": "0.1.0",
+  "description": "Which circle of Dante's hell are you going to for how you talk to your AI agent?",
+  "type": "module",
+  "bin": { "go-to-hell": "src/cli.js" },
+  "files": ["src"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18.17" },
+  "license": "MIT",
+  "repository": "github:klava-labs/go-to-hell"
+}
